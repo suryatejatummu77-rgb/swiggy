@@ -7,147 +7,158 @@
         header{
             background-color: orange;
             border: 2px solid;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 5px 20px;
         }
         .img{
-            float: left;
             height: 50px;
         }
-        .list{
+        nav ul.list{
             list-style: none;
-            text-decoration: none;
             display: flex;
-            justify-content: right;
+            flex-direction: row;  /* nav items in row */
+            flex-wrap: wrap;      /* wrap if small screen */
             gap: 40px;
+            margin: 0;
+            padding: 0;
         }
+        nav ul.list li{
+            flex: 1 1 auto;       /* grow/shrink nav items */
+            text-align: center;
+            cursor: pointer;
+        }
+
         .main{
             position: relative;
-      display: inline-block;
-      text-align: center;
+            display: inline-block;
+            text-align: center;
+            width: 100%;
         }
         .food{
             width: 100%;
-      height: auto;
+            height: auto;
         }
         .text{
             position: absolute;
-             
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      color: white;
-      font-size: 24px;
-      font-weight: bold;
-      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
         }
         main{
             text-align: center;
         }
-        /* .food{
-            float: right;
-            padding: 20px;
-            border-radius: 200px;
-        } */
-         
-         .content {
+
+        .content {
             max-width: 2000px;
             margin: 20px auto;
             padding: 0 15px;
             text-align: center;
-           
-            
         }
 
         .cards {
             display: flex;
-            
-            flex-wrap: wrap;
-            justify-content:space-evenly;
+            flex-direction: row;   /* cards aligned in a row */
+            flex-wrap: wrap;       /* wrap when small */
+            justify-content: space-evenly;
             gap: 20px;
-             box-shadow: 2px 3px 10px grey ;
+            box-shadow: 2px 3px 10px grey ;
+            padding: 20px;
         }
-         .card {
-            background-color:white;
+        .card {
+            background-color: white;
             border-radius: 6px;
             box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-            width: 400px;
-            /* height: 400px; */
+            flex: 1 1 250px;      /* grow | shrink | basis */
+            max-width: 400px;
             text-align: center;
             overflow: hidden;
+            padding: 10px;
         }
         .order{
             background-color: black;
             color: white;
+            border: none;
+            padding: 6px 12px;
+            cursor: pointer;
+            border-radius: 4px;
         }
         footer{
             background-color: orangered;
             border: 2px solid;
             text-align: center;
+            padding: 15px;
+            margin-top: 30px;
         }
     </style>
 </head>
 <body>
     <header>
-        <img class="img"   src="icon.png" alt="logo" height="70px" width="70px">
+        <img class="img" src="icon.png" alt="logo" height="70px" width="70px">
         <nav>
             <ul class="list">
-            <li>HOME</li>
-            <li>MENU</li>
-            <li>CONTACTS</li>
+                <li>HOME</li>
+                <li>MENU</li>
+                <li>CONTACTS</li>
             </ul>
         </nav>
     </header>
     <br><br>
     <main>
         <div class="main">
-            <img class="food"   src="food.png" alt="food">
+            <img class="food" src="food.png" alt="food">
             <div class="text">
-        
-         <h3>Order food from favourite restaurants near you.</h3>
+                <h3>Order food from favourite restaurants near you.</h3>
             </div>
         </div>
     </main>
-    <div >
-        <h1> Best offers you Need</h1>
+    <div>
+        <center>
+            <h1>Best offers you Need</h1>
+        </center>
         <div class="content">
-             <div class="cards">
+            <div class="cards">
                 <div class="card">
                     <img class="img1" src="img1.png" alt="img1" height="200px" width="200px" >
-                    <h2> pizza hut</h2>
+                    <h2>Pizza Hut</h2>
                     <p>Pizza, Fast Food</p>
-                    <p> at299
+                    <p>at 299
                     <button class="order">Order Now</button></p>
                 </div>
                 <div class="card">
-                    <img class="img2" src="img2.png" alt="img1" height="200px" width="200px" >
-                    <h2> Easybites </h2>
+                    <img class="img2" src="img2.png" alt="img2" height="200px" width="200px" >
+                    <h2>Easybites</h2>
                     <p>Snacks, Fast Food</p>
-                    <p> at499
+                    <p>at 499
                     <button class="order">Order Now</button></p>
                 </div>
                 <div class="card">
-                    <img class="img3" src="img3.png" alt="img1" height="200px" width="200px" >
-                    <h2> Burger King  </h2>
+                    <img class="img3" src="img3.png" alt="img3" height="200px" width="200px" >
+                    <h2>Burger King</h2>
                     <p>Snacks, Fast Food</p>
-                    <p> at499
+                    <p>at 499
                     <button class="order">Order Now</button></p>
                 </div>
                 <div class="card">
-                    <img class="img3" src="img4.png" alt="img1" height="200px" width="200px" >
-                    <h2> chicken </h2>
+                    <img class="img4" src="img4.png" alt="img4" height="200px" width="200px" >
+                    <h2>Chicken</h2>
                     <p>Non-veg</p>
-                    <p> at499
+                    <p>at 499
                     <button class="order">Order Now</button></p>
                 </div>
-             </div>
-
+            </div>
         </div>
     </div>
     <footer>
-    <h3>Call : +91 99726 58909</h3>
-    <p>Email : support@ordernow.com</p>
-    <p>Address : 123, Main Street, City, Country</p>
-</footer>
-    
+        <h3>Call : +91 99726 58909</h3>
+        <p>Email : support@ordernow.com</p>
+        <p>Address : 123, Main Street, City, Country</p>
+    </footer>
 </body>
-
 </html>
+
